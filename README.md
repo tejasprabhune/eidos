@@ -1,3 +1,5 @@
+![cover](https://github.com/tejasprabhune/eidos/blob/assets/eidos_cover.png)
+
 # eidos
 
 Gene annotation with foundation models and structured decoding.
