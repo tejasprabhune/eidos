@@ -1,0 +1,883 @@
+# Eidos mammalian species configuration v1
+# 80 train, 4 val, 6 test_shared, 6 test_heldout
+# Total: 96 species
+#
+# Selection: chromosome-level NCBI RefSeq assemblies
+# Training is a superset of ANNEVO's mammalian training data
+# Test tier1: from ANNEVO's test set; tier2: absent from ANNEVO's table
+
+species:
+
+  # ---- Test Tier 1: ANNEVO test species ----
+  Homo_sapiens:
+    accession: GCF_000001405.40
+    asm_name: GRCh38.p14
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/GCF_000001405.40_GRCh38.p14/
+    data_split: test
+    tier: shared
+    annevo_busco: 99.8
+    annevo_usage: Test
+    genome_size_bp: 3099441038
+    protein_coding_genes: 20076
+  Rattus_norvegicus:
+    accession: GCF_036323735.1
+    asm_name: GRCr8
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/323/735/GCF_036323735.1_GRCr8/
+    data_split: test
+    tier: shared
+    annevo_busco: 99.6
+    annevo_usage: Test
+    genome_size_bp: 2849581192
+    protein_coding_genes: 23154
+  Sus_scrofa:
+    accession: GCF_000003025.6
+    asm_name: Sscrofa11.1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/003/025/GCF_000003025.6_Sscrofa11.1/
+    data_split: test
+    tier: shared
+    annevo_busco: 98.7
+    annevo_usage: Test
+    genome_size_bp: 2501895775
+    protein_coding_genes: 20666
+  Bos_taurus:
+    accession: GCF_002263795.3
+    asm_name: ARS-UCD2.0
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/263/795/GCF_002263795.3_ARS-UCD2.0/
+    data_split: test
+    tier: shared
+    annevo_busco: 99.4
+    annevo_usage: Test
+    genome_size_bp: 2770669782
+    protein_coding_genes: 21667
+  Felis_catus:
+    accession: GCF_018350175.1
+    asm_name: F.catus_Fca126_mat1.0
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/350/175/GCF_018350175.1_F.catus_Fca126_mat1.0/
+    data_split: test
+    tier: shared
+    annevo_busco: 99.7
+    annevo_usage: Test
+    genome_size_bp: 2425730029
+    protein_coding_genes: 20453
+  Tachyglossus_aculeatus:
+    accession: GCF_015852505.1
+    asm_name: mTacAcu1.pri
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/852/505/GCF_015852505.1_mTacAcu1.pri/
+    data_split: test
+    tier: shared
+    annevo_busco: 92.3
+    annevo_usage: Test
+    genome_size_bp: 2213004214
+    protein_coding_genes: 18929
+
+  # ---- Test Tier 2: truly held-out ----
+  Gorilla_gorilla_gorilla:
+    accession: GCF_029281585.2
+    asm_name: NHGRI_mGorGor1-v2.1_pri
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/029/281/585/GCF_029281585.2_NHGRI_mGorGor1-v2.1_pri/
+    data_split: test
+    tier: heldout
+    genome_size_bp: 3545834224
+    protein_coding_genes: 22640
+  Macrotis_lagotis:
+    accession: GCF_037893015.1
+    asm_name: bilby.v1.9.chrom.fasta
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/037/893/015/GCF_037893015.1_bilby.v1.9.chrom.fasta/
+    data_split: test
+    tier: heldout
+    genome_size_bp: 3655715178
+    protein_coding_genes: 21156
+  Tenrec_ecaudatus:
+    accession: GCF_050624435.1
+    asm_name: mTenEca1.hap1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/050/624/435/GCF_050624435.1_mTenEca1.hap1/
+    data_split: test
+    tier: heldout
+    genome_size_bp: 3922859826
+    protein_coding_genes: 21285
+  Tamandua_tetradactyla:
+    accession: GCF_023851605.1
+    asm_name: mTamTet1.pri
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/851/605/GCF_023851605.1_mTamTet1.pri/
+    data_split: test
+    tier: heldout
+    genome_size_bp: 3205724741
+    protein_coding_genes: 21002
+  Diceros_bicornis_minor:
+    accession: GCF_020826845.1
+    asm_name: mDicBic1.mat.cur
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/826/845/GCF_020826845.1_mDicBic1.mat.cur/
+    data_split: test
+    tier: heldout
+    genome_size_bp: 3005519209
+    protein_coding_genes: 21434
+  Pseudorca_crassidens:
+    accession: GCF_039906515.1
+    asm_name: mPseCra1.hap1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/039/906/515/GCF_039906515.1_mPseCra1.hap1/
+    data_split: test
+    tier: heldout
+    genome_size_bp: 2674592094
+    protein_coding_genes: 18472
+
+  # ---- Validation ----
+  Oryctolagus_cuniculus:
+    accession: GCF_964237555.1
+    asm_name: mOryCun1.1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/237/555/GCF_964237555.1_mOryCun1.1/
+    data_split: val
+    annevo_busco: 95.8
+    annevo_usage: Not used
+    genome_size_bp: 2804657419
+    protein_coding_genes: 21895
+  Dasypus_novemcinctus:
+    accession: GCF_030445035.2
+    asm_name: mDasNov1.1.hap2
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/030/445/035/GCF_030445035.2_mDasNov1.1.hap2/
+    data_split: val
+    annevo_busco: 97.7
+    annevo_usage: Not used
+    genome_size_bp: 3610534858
+    protein_coding_genes: 21697
+  Myotis_daubentonii:
+    accession: GCF_963259705.1
+    asm_name: mMyoDau2.1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/259/705/GCF_963259705.1_mMyoDau2.1/
+    data_split: val
+    annevo_busco: 99.4
+    annevo_usage: Not used
+    genome_size_bp: 2127807131
+    protein_coding_genes: 21049
+  Ovis_aries:
+    accession: GCF_016772045.2
+    asm_name: ARS-UI_Ramb_v3.0
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/772/045/GCF_016772045.2_ARS-UI_Ramb_v3.0/
+    data_split: val
+    annevo_busco: 99.6
+    annevo_usage: Not used
+    genome_size_bp: 2654047367
+    protein_coding_genes: 21300
+
+  # ---- Training: ANNEVO train species ----
+  Camelus_ferus:
+    accession: GCF_009834535.1
+    asm_name: BCGSAC_Cfer_1.0
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/834/535/GCF_009834535.1_BCGSAC_Cfer_1.0/
+    data_split: train
+    annevo_busco: 99
+    annevo_usage: Train
+    genome_size_bp: 2087077296
+    protein_coding_genes: 20222
+  Cervus_elaphus:
+    accession: GCF_910594005.1
+    asm_name: mCerEla1.1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/910/594/005/GCF_910594005.1_mCerEla1.1/
+    data_split: train
+    annevo_busco: 99.8
+    annevo_usage: Train
+    genome_size_bp: 2886603524
+    protein_coding_genes: 22941
+  Eubalaena_glacialis:
+    accession: GCF_028564815.1
+    asm_name: mEubGla1.1.hap2.+ XY
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/564/815/GCF_028564815.1_mEubGla1.1.hap2._XY/
+    data_split: train
+    annevo_busco: 99.2
+    annevo_usage: Train
+    genome_size_bp: 2843675187
+    protein_coding_genes: 20149
+  Leopardus_geoffroyi:
+    accession: GCF_018350155.1
+    asm_name: O.geoffroyi_Oge1_pat1.0
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/350/155/GCF_018350155.1_O.geoffroyi_Oge1_pat1.0/
+    data_split: train
+    annevo_busco: 99.8
+    annevo_usage: Train
+    genome_size_bp: 2426370816
+    protein_coding_genes: 20127
+  Meles_meles:
+    accession: GCF_922984935.2
+    asm_name: mMelMel3.2 paternal haplotype
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/922/984/935/GCF_922984935.2_mMelMel3.2_paternal_haplotype/
+    data_split: train
+    annevo_busco: 99.8
+    annevo_usage: Train
+    genome_size_bp: 2738678004
+    protein_coding_genes: 21049
+  Mus_musculus:
+    accession: GCF_000001635.27
+    asm_name: GRCm39
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/635/GCF_000001635.27_GRCm39/
+    data_split: train
+    annevo_busco: 99.8
+    annevo_usage: Train
+    genome_size_bp: 2728206152
+    protein_coding_genes: 22198
+  Mustela_lutreola:
+    accession: GCF_030435805.1
+    asm_name: mMusLut2.pri
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/030/435/805/GCF_030435805.1_mMusLut2.pri/
+    data_split: train
+    annevo_busco: 99.7
+    annevo_usage: Train
+    genome_size_bp: 2586268927
+    protein_coding_genes: 20701
+  Neofelis_nebulosa:
+    accession: GCF_028018385.1
+    asm_name: mNeoNeb1.pri
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/018/385/GCF_028018385.1_mNeoNeb1.pri/
+    data_split: train
+    annevo_busco: 99.8
+    annevo_usage: Train
+    genome_size_bp: 2468345093
+    protein_coding_genes: 20501
+  Neogale_vison:
+    accession: GCF_020171115.1
+    asm_name: ASM_NN_V1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/171/115/GCF_020171115.1_ASM_NN_V1/
+    data_split: train
+    annevo_busco: 99.7
+    annevo_usage: Train
+    genome_size_bp: 2681198719
+    protein_coding_genes: 20422
+  Ornithorhynchus_anatinus:
+    accession: GCF_004115215.2
+    asm_name: mOrnAna1.pri.v4
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/115/215/GCF_004115215.2_mOrnAna1.pri.v4/
+    data_split: train
+    annevo_busco: 92.9
+    annevo_usage: Train
+    genome_size_bp: 1859264908
+    protein_coding_genes: 18152
+  Phacochoerus_africanus:
+    accession: GCF_016906955.1
+    asm_name: ROS_Pafr_v1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/906/955/GCF_016906955.1_ROS_Pafr_v1/
+    data_split: train
+    annevo_busco: 99.5
+    annevo_usage: Train
+    genome_size_bp: 2435083091
+    protein_coding_genes: 20276
+  Prionailurus_viverrinus:
+    accession: GCF_022837055.1
+    asm_name: UM_Priviv_1.0
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/837/055/GCF_022837055.1_UM_Priviv_1.0/
+    data_split: train
+    annevo_busco: 99.8
+    annevo_usage: Train
+    genome_size_bp: 2461545606
+    protein_coding_genes: 20111
+  Rhinolophus_ferrumequinum:
+    accession: GCF_004115265.2
+    asm_name: mRhiFer1_v1.p
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/115/265/GCF_004115265.2_mRhiFer1_v1.p/
+    data_split: train
+    annevo_busco: 99.5
+    annevo_usage: Train
+    genome_size_bp: 2075768562
+    protein_coding_genes: 19652
+
+  # ---- Training: additional high-BUSCO species ----
+  Pan_troglodytes:
+    accession: GCF_028858775.2
+    asm_name: NHGRI_mPanTro3-v2.1_pri
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/858/775/GCF_028858775.2_NHGRI_mPanTro3-v2.0_pri/
+    data_split: train
+    annevo_busco: 99.8
+    annevo_usage: Not used
+    genome_size_bp: 3177739762
+    protein_coding_genes: 22561
+  Panthera_tigris:
+    accession: GCF_018350195.1
+    asm_name: P.tigris_Pti1_mat1.1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/350/195/GCF_018350195.1_P.tigris_Pti1_mat1.1/
+    data_split: train
+    annevo_busco: 99.7
+    annevo_usage: Not used
+    genome_size_bp: 2408678698
+    protein_coding_genes: 20232
+  Acinonyx_jubatus:
+    accession: GCF_027475565.1
+    asm_name: VMU_Ajub_asm_v1.0
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/027/475/565/GCF_027475565.1_VMU_Ajub_asm_v1.0/
+    data_split: train
+    annevo_busco: 99.7
+    annevo_usage: Not used
+    genome_size_bp: 2377417351
+    protein_coding_genes: 19999
+  Pan_paniscus:
+    accession: GCF_029289425.2
+    asm_name: NHGRI_mPanPan1-v2.1_pri
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/029/289/425/GCF_029289425.2_NHGRI_mPanPan1-v2.0_pri/
+    data_split: train
+    annevo_busco: 99.6
+    annevo_usage: Not used
+    genome_size_bp: 3244888708
+    protein_coding_genes: 22890
+  Bos_javanicus:
+    accession: GCF_032452875.1
+    asm_name: ARS-OSU_banteng_1.0
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/032/452/875/GCF_032452875.1_ARS-OSU_banteng_1.0/
+    data_split: train
+    annevo_busco: 99.6
+    annevo_usage: Not used
+    genome_size_bp: 2972795249
+    protein_coding_genes: 21582
+  Nycticebus_coucang:
+    accession: GCF_027406575.1
+    asm_name: mNycCou1.pri
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/027/406/575/GCF_027406575.1_mNycCou1.pri/
+    data_split: train
+    annevo_busco: 99.5
+    annevo_usage: Not used
+    genome_size_bp: 2917154053
+    protein_coding_genes: 22137
+  Callithrix_jacchus:
+    accession: GCF_049354715.1
+    asm_name: calJac240_pri
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/049/354/715/GCF_049354715.1_calJac240_pri/
+    data_split: train
+    annevo_busco: 99.5
+    annevo_usage: Not used
+    genome_size_bp: 2933409465
+    protein_coding_genes: 21743
+  Pongo_abelii:
+    accession: GCF_028885655.2
+    asm_name: NHGRI_mPonAbe1-v2.1_pri
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/885/655/GCF_028885655.2_NHGRI_mPonAbe1-v2.0_pri/
+    data_split: train
+    annevo_busco: 99.5
+    annevo_usage: Not used
+    genome_size_bp: 3259853530
+    protein_coding_genes: 22189
+  Dama_dama:
+    accession: GCF_033118175.1
+    asm_name: ASM3311817v1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/033/118/175/GCF_033118175.1_ASM3311817v1/
+    data_split: train
+    annevo_busco: 99.5
+    annevo_usage: Not used
+    genome_size_bp: 3104280228
+    protein_coding_genes: 22157
+  Sciurus_carolinensis:
+    accession: GCF_902686445.1
+    asm_name: mSciCar1.2
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/686/445/GCF_902686445.1_mSciCar1.2/
+    data_split: train
+    annevo_busco: 99.5
+    annevo_usage: Not used
+    genome_size_bp: 2815397268
+    protein_coding_genes: 21959
+  Rhinopithecus_roxellana:
+    accession: GCF_007565055.1
+    asm_name: ASM756505v1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/007/565/055/GCF_007565055.1_ASM756505v1/
+    data_split: train
+    annevo_busco: 99.4
+    annevo_usage: Not used
+    genome_size_bp: 3038460517
+    protein_coding_genes: 21094
+  Nomascus_leucogenys:
+    accession: GCF_006542625.1
+    asm_name: Asia_NLE_v1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/006/542/625/GCF_006542625.1_Asia_NLE_v1/
+    data_split: train
+    annevo_busco: 99.4
+    annevo_usage: Not used
+    genome_size_bp: 2843966406
+    protein_coding_genes: 20527
+  Canis_lupus_dingo:
+    accession: GCF_003254725.2
+    asm_name: ASM325472v2
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/254/725/GCF_003254725.2_ASM325472v2/
+    data_split: train
+    annevo_busco: 99.4
+    annevo_usage: Not used
+    genome_size_bp: 2349862946
+    protein_coding_genes: 20775
+  Capra_hircus:
+    accession: GCF_001704415.2
+    asm_name: ARS1.2
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/704/415/GCF_001704415.2_ARS1.2/
+    data_split: train
+    annevo_busco: 99.3
+    annevo_usage: Not used
+    genome_size_bp: 2922600443
+    protein_coding_genes: 20572
+  Lepus_europaeus:
+    accession: GCF_033115175.1
+    asm_name: mLepTim1.pri
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/033/115/175/GCF_033115175.1_mLepTim1.pri/
+    data_split: train
+    annevo_busco: 99.3
+    annevo_usage: Not used
+    genome_size_bp: 2930954587
+    protein_coding_genes: 21467
+  Meriones_unguiculatus:
+    accession: GCF_030254825.1
+    asm_name: Bangor_MerUng_6.1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/030/254/825/GCF_030254825.1_Bangor_MerUng_6.1/
+    data_split: train
+    annevo_busco: 99.3
+    annevo_usage: Not used
+    genome_size_bp: 2702201048
+    protein_coding_genes: 21259
+  Mustela_erminea:
+    accession: GCF_009829155.1
+    asm_name: mMusErm1.Pri
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/829/155/GCF_009829155.1_mMusErm1.Pri/
+    data_split: train
+    annevo_busco: 99.3
+    annevo_usage: Not used
+    genome_size_bp: 2445200799
+    protein_coding_genes: 20934
+  Saccopteryx_bilineata:
+    accession: GCF_036850765.1
+    asm_name: mSacBil1_pri_phased_curated
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/850/765/GCF_036850765.1_mSacBil1_pri_phased_curated/
+    data_split: train
+    annevo_busco: 99.3
+    annevo_usage: Not used
+    genome_size_bp: 2612309609
+    protein_coding_genes: 19291
+  Arvicanthis_niloticus:
+    accession: GCF_011762505.2
+    asm_name: mArvNil1.pat.X
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/011/762/505/GCF_011762505.2_mArvNil1.pat.X/
+    data_split: train
+    annevo_busco: 99.3
+    annevo_usage: Not used
+    genome_size_bp: 2496761438
+    protein_coding_genes: 21696
+  Equus_asinus:
+    accession: GCF_041296235.1
+    asm_name: EquAss-T2T_v2
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/041/296/235/GCF_041296235.1_EquAss-T2T_v2/
+    data_split: train
+    annevo_busco: 99.2
+    annevo_usage: Not used
+    genome_size_bp: 2797756172
+    protein_coding_genes: 21414
+  Equus_caballus:
+    accession: GCF_041296265.1
+    asm_name: TB-T2T
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/041/296/265/GCF_041296265.1_TB-T2T/
+    data_split: train
+    annevo_busco: 99.2
+    annevo_usage: Not used
+    genome_size_bp: 2769438211
+    protein_coding_genes: 21772
+  Bubalus_bubalis:
+    accession: GCF_019923935.1
+    asm_name: NDDB_SH_1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/923/935/GCF_019923935.1_NDDB_SH_1/
+    data_split: train
+    annevo_busco: 99.2
+    annevo_usage: Not used
+    genome_size_bp: 2622444281
+    protein_coding_genes: 21359
+  Neomonachus_schauinslandi:
+    accession: GCF_002201575.2
+    asm_name: ASM220157v2
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/201/575/GCF_002201575.2_ASM220157v2/
+    data_split: train
+    annevo_busco: 99.1
+    annevo_usage: Not used
+    genome_size_bp: 2419443398
+    protein_coding_genes: 19838
+  Vulpes_lagopus:
+    accession: GCF_018345385.1
+    asm_name: ASM1834538v1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/345/385/GCF_018345385.1_ASM1834538v1/
+    data_split: train
+    annevo_busco: 99.1
+    annevo_usage: Not used
+    genome_size_bp: 2345533697
+    protein_coding_genes: 20695
+  Arvicola_amphibius:
+    accession: GCF_903992535.2
+    asm_name: mArvAmp1.2
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/903/992/535/GCF_903992535.2_mArvAmp1.2/
+    data_split: train
+    annevo_busco: 99.1
+    annevo_usage: Not used
+    genome_size_bp: 2297766297
+    protein_coding_genes: 21424
+  Equus_quagga:
+    accession: GCF_021613505.1
+    asm_name: UCLA_HA_Equagga_1.0
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/613/505/GCF_021613505.1_UCLA_HA_Equagga_1.0/
+    data_split: train
+    annevo_busco: 99
+    annevo_usage: Not used
+    genome_size_bp: 2500914156
+    protein_coding_genes: 21070
+  Marmota_flaviventris:
+    accession: GCF_047511675.1
+    asm_name: mMarFla1.hap1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/047/511/675/GCF_047511675.1_mMarFla1.hap1/
+    data_split: train
+    annevo_busco: 99
+    annevo_usage: Not used
+    genome_size_bp: 2704651887
+    protein_coding_genes: 21191
+  Balaenoptera_acutorostrata:
+    accession: GCF_949987535.1
+    asm_name: mBalAcu1.1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/987/535/GCF_949987535.1_mBalAcu1.1/
+    data_split: train
+    annevo_busco: 98.9
+    annevo_usage: Not used
+    genome_size_bp: 2772885358
+    protein_coding_genes: 20286
+  Balaenoptera_musculus:
+    accession: GCF_009873245.2
+    asm_name: mBalMus1.pri.v3
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/873/245/GCF_009873245.2_mBalMus1.pri.v3/
+    data_split: train
+    annevo_busco: 98.9
+    annevo_usage: Not used
+    genome_size_bp: 2374852541
+    protein_coding_genes: 19686
+  Loxodonta_africana:
+    accession: GCF_030014295.1
+    asm_name: mLoxAfr1.hap2
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/030/014/295/GCF_030014295.1_mLoxAfr1.hap2/
+    data_split: train
+    annevo_busco: 98.9
+    annevo_usage: Not used
+    genome_size_bp: 3540876381
+    protein_coding_genes: 22303
+  Mus_pahari:
+    accession: GCF_900095145.1
+    asm_name: PAHARI_EIJ_v1.1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/095/145/GCF_900095145.1_PAHARI_EIJ_v1.1/
+    data_split: train
+    annevo_busco: 98.9
+    annevo_usage: Not used
+    genome_size_bp: 2475012951
+    protein_coding_genes: 20482
+  Chlorocebus_sabaeus:
+    accession: GCF_047675955.1
+    asm_name: mChlSab1.0.hap1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/047/675/955/GCF_047675955.1_mChlSab1.0.hap1/
+    data_split: train
+    annevo_busco: 98.9
+    annevo_usage: Not used
+    genome_size_bp: 3267373866
+    protein_coding_genes: 20783
+  Theropithecus_gelada:
+    accession: GCF_003255815.1
+    asm_name: Tgel_1.0
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/255/815/GCF_003255815.1_Tgel_1.0/
+    data_split: train
+    annevo_busco: 98.8
+    annevo_usage: Not used
+    genome_size_bp: 2889614139
+    protein_coding_genes: 20683
+  Orcinus_orca:
+    accession: GCF_937001465.1
+    asm_name: mOrcOrc1.1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/937/001/465/GCF_937001465.1_mOrcOrc1.1/
+    data_split: train
+    annevo_busco: 98.8
+    annevo_usage: Not used
+    genome_size_bp: 2647335075
+    protein_coding_genes: 19396
+  Phyllostomus_discolor:
+    accession: GCF_004126475.2
+    asm_name: mPhyDis1.pri.v3
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/126/475/GCF_004126475.2_mPhyDis1.pri.v3/
+    data_split: train
+    annevo_busco: 98.8
+    annevo_usage: Not used
+    genome_size_bp: 2108832841
+    protein_coding_genes: 19754
+  Manis_pentadactyla:
+    accession: GCF_030020395.1
+    asm_name: mManPen7.hap1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/030/020/395/GCF_030020395.1_mManPen7.hap1/
+    data_split: train
+    annevo_busco: 98.8
+    annevo_usage: Not used
+    genome_size_bp: 2840164579
+    protein_coding_genes: 21077
+  Lemur_catta:
+    accession: GCF_020740605.2
+    asm_name: mLemCat1.pri
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/740/605/GCF_020740605.2_mLemCat1.pri/
+    data_split: train
+    annevo_busco: 98.7
+    annevo_usage: Not used
+    genome_size_bp: 2245584463
+    protein_coding_genes: 19990
+  Globicephala_melas:
+    accession: GCF_963455315.2
+    asm_name: mGloMel1.2
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/455/315/GCF_963455315.2_mGloMel1.2/
+    data_split: train
+    annevo_busco: 98.7
+    annevo_usage: Not used
+    genome_size_bp: 2651276051
+    protein_coding_genes: 18508
+  Ochotona_princeps:
+    accession: GCF_030435755.1
+    asm_name: mOchPri1.hap1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/030/435/755/GCF_030435755.1_mOchPri1.hap1/
+    data_split: train
+    annevo_busco: 98.7
+    annevo_usage: Not used
+    genome_size_bp: 2555444530
+    protein_coding_genes: 20332
+  Mus_caroli:
+    accession: GCF_900094665.2
+    asm_name: CAROLI_EIJ_v1.1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/094/665/GCF_900094665.2_CAROLI_EIJ_v1.1/
+    data_split: train
+    annevo_busco: 98.7
+    annevo_usage: Not used
+    genome_size_bp: 2552816249
+    protein_coding_genes: 21002
+  Mesoplodon_densirostris:
+    accession: GCF_025265405.1
+    asm_name: mMesDen1 primary haplotype
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/265/405/GCF_025265405.1_mMesDen1_primary_haplotype/
+    data_split: train
+    annevo_busco: 98.7
+    annevo_usage: Not used
+    genome_size_bp: 2683375131
+    protein_coding_genes: 19759
+  Delphinus_delphis:
+    accession: GCF_949987515.2
+    asm_name: mDelDel1.2
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/987/515/GCF_949987515.2_mDelDel1.2/
+    data_split: train
+    annevo_busco: 98.6
+    annevo_usage: Not used
+    genome_size_bp: 2663516986
+    protein_coding_genes: 18393
+  Phocoena_phocoena:
+    accession: GCF_963924675.1
+    asm_name: mPhoPho1.1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/924/675/GCF_963924675.1_mPhoPho1.1/
+    data_split: train
+    annevo_busco: 98.6
+    annevo_usage: Not used
+    genome_size_bp: 2512713112
+    protein_coding_genes: 18252
+  Phocoena_sinus:
+    accession: GCF_008692025.1
+    asm_name: mPhoSin1.pri
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/008/692/025/GCF_008692025.1_mPhoSin1.pri/
+    data_split: train
+    annevo_busco: 98.6
+    annevo_usage: Not used
+    genome_size_bp: 2371524154
+    protein_coding_genes: 19069
+  Macaca_nemestrina:
+    accession: GCF_043159975.1
+    asm_name: mMacNem.hap1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/043/159/975/GCF_043159975.1_mMacNem.hap1/
+    data_split: train
+    annevo_busco: 98.5
+    annevo_usage: Not used
+    genome_size_bp: 3116288670
+    protein_coding_genes: 21128
+  Choloepus_didactylus:
+    accession: GCF_015220235.1
+    asm_name: mChoDid1.pri
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/220/235/GCF_015220235.1_mChoDid1.pri/
+    data_split: train
+    annevo_busco: 98.5
+    annevo_usage: Not used
+    genome_size_bp: 3214686105
+    protein_coding_genes: 23549
+  Microtus_ochrogaster:
+    accession: GCF_000317375.1
+    asm_name: MicOch1.0
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/317/375/GCF_000317375.1_MicOch1.0/
+    data_split: train
+    annevo_busco: 98.5
+    annevo_usage: Not used
+    genome_size_bp: 2287340943
+    protein_coding_genes: 20077
+  Lagenorhynchus_albirostris:
+    accession: GCF_949774975.1
+    asm_name: mLagAlb1.1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/774/975/GCF_949774975.1_mLagAlb1.1/
+    data_split: train
+    annevo_busco: 98.4
+    annevo_usage: Not used
+    genome_size_bp: 2544819402
+    protein_coding_genes: 19117
+  Mastomys_coucha:
+    accession: GCF_008632895.1
+    asm_name: UCSF_Mcou_1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/008/632/895/GCF_008632895.1_UCSF_Mcou_1/
+    data_split: train
+    annevo_busco: 98.4
+    annevo_usage: Not used
+    genome_size_bp: 2507168619
+    protein_coding_genes: 20166
+  Lynx_canadensis:
+    accession: GCF_007474595.2
+    asm_name: mLynCan4.pri.v2
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/007/474/595/GCF_007474595.2_mLynCan4.pri.v2/
+    data_split: train
+    annevo_busco: 98.4
+    annevo_usage: Not used
+    genome_size_bp: 2407810255
+    protein_coding_genes: 19742
+  Ursus_arctos:
+    accession: GCF_023065955.2
+    asm_name: UrsArc2.0
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/065/955/GCF_023065955.2_UrsArc2.0/
+    data_split: train
+    annevo_busco: 98.3
+    annevo_usage: Not used
+    genome_size_bp: 2423401459
+    protein_coding_genes: 20319
+  Kogia_breviceps:
+    accession: GCF_026419965.1
+    asm_name: mKogBre1 haplotype 1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/419/965/GCF_026419965.1_mKogBre1_haplotype_1/
+    data_split: train
+    annevo_busco: 98.3
+    annevo_usage: Not used
+    genome_size_bp: 2555838840
+    protein_coding_genes: 18349
+  Microcebus_murinus:
+    accession: GCF_040939455.1
+    asm_name: M.murinus_Inina_mat1.0
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/040/939/455/GCF_040939455.1_M.murinus_Inina_mat1.0/
+    data_split: train
+    annevo_busco: 98.3
+    annevo_usage: Not used
+    genome_size_bp: 2350949499
+    protein_coding_genes: 19994
+  Camelus_dromedarius:
+    accession: GCF_036321535.1
+    asm_name: mCamDro1.pat
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/321/535/GCF_036321535.1_mCamDro1.pat/
+    data_split: train
+    annevo_busco: 98.2
+    annevo_usage: Not used
+    genome_size_bp: 2306603094
+    protein_coding_genes: 19771
+  Canis_lupus_familiaris:
+    accession: GCF_000002285.5
+    asm_name: Dog10K_Boxer_Tasha
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/285/GCF_000002285.5_Dog10K_Boxer_Tasha/
+    data_split: train
+    annevo_busco: 98
+    annevo_usage: Not used
+    genome_size_bp: 2312785471
+    protein_coding_genes: 20087
+  Peromyscus_leucopus:
+    accession: GCF_004664715.2
+    asm_name: UCI_PerLeu_2.1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/664/715/GCF_004664715.2_UCI_PerLeu_2.1/
+    data_split: train
+    annevo_busco: 98
+    annevo_usage: Not used
+    genome_size_bp: 2475164510
+    protein_coding_genes: 22198
+  Ailuropoda_melanoleuca:
+    accession: GCF_002007445.2
+    asm_name: ASM200744v3
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/007/445/GCF_002007445.2_ASM200744v3/
+    data_split: train
+    annevo_busco: 97.9
+    annevo_usage: Not used
+    genome_size_bp: 2440260518
+    protein_coding_genes: 20837
+  Panthera_uncia:
+    accession: GCF_023721935.1
+    asm_name: Puncia_PCG_1.0
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/721/935/GCF_023721935.1_Puncia_PCG_1.0/
+    data_split: train
+    annevo_busco: 97.9
+    annevo_usage: Not used
+    genome_size_bp: 2433972596
+    protein_coding_genes: 20201
+  Papio_anubis:
+    accession: GCF_008728515.1
+    asm_name: Panubis1.0
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/008/728/515/GCF_008728515.1_Panubis1.0/
+    data_split: train
+    annevo_busco: 97.8
+    annevo_usage: Not used
+    genome_size_bp: 2869804647
+    protein_coding_genes: 21087
+  Erinaceus_europaeus:
+    accession: GCF_950295315.1
+    asm_name: mEriEur2.1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/950/295/315/GCF_950295315.1_mEriEur2.1/
+    data_split: train
+    annevo_busco: 97.7
+    annevo_usage: Not used
+    genome_size_bp: 2720683831
+    protein_coding_genes: 20879
+  Dromiciops_gliroides:
+    accession: GCF_019393635.1
+    asm_name: mDroGli1.pri
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/393/635/GCF_019393635.1_mDroGli1.pri/
+    data_split: train
+    annevo_busco: 97.6
+    annevo_usage: Not used
+    genome_size_bp: 3303199800
+    protein_coding_genes: 21870
+  Onychomys_torridus:
+    accession: GCF_903995425.1
+    asm_name: mOncTor1.1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/903/995/425/GCF_903995425.1_mOncTor1.1/
+    data_split: train
+    annevo_busco: 97.6
+    annevo_usage: Not used
+    genome_size_bp: 2468394440
+    protein_coding_genes: 20942
+  Peromyscus_eremicus:
+    accession: GCF_949786415.1
+    asm_name: PerEre_H2_v1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/786/415/GCF_949786415.1_PerEre_H2_v1/
+    data_split: train
+    annevo_busco: 97.6
+    annevo_usage: Not used
+    genome_size_bp: 2916547091
+    protein_coding_genes: 22148
+  Vulpes_vulpes:
+    accession: GCF_048418805.1
+    asm_name: VulVul3
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/048/418/805/GCF_048418805.1_VulVul3/
+    data_split: train
+    annevo_busco: 97.5
+    annevo_usage: Not used
+    genome_size_bp: 2395584468
+    protein_coding_genes: 19905
+  Panthera_leo:
+    accession: GCF_018350215.1
+    asm_name: P.leo_Ple1_pat1.1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/350/215/GCF_018350215.1_P.leo_Ple1_pat1.1/
+    data_split: train
+    annevo_busco: 97.5
+    annevo_usage: Not used
+    genome_size_bp: 2297552363
+    protein_coding_genes: 19491
+  Urocitellus_parryii:
+    accession: GCF_045843805.1
+    asm_name: mUroPar1.hap1
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/045/843/805/GCF_045843805.1_mUroPar1.hap1/
+    data_split: train
+    annevo_busco: 97.4
+    annevo_usage: Not used
+    genome_size_bp: 2935776410
+    protein_coding_genes: 21555
+  Piliocolobus_tephrosceles:
+    accession: GCF_002776525.5
+    asm_name: ASM277652v5
+    ftp: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/776/525/GCF_002776525.5_ASM277652v5/
+    data_split: train
+    annevo_busco: 97.4
+    annevo_usage: Not used
+    genome_size_bp: 2993041957
+    protein_coding_genes: 21528

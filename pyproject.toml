@@ -1,0 +1,34 @@
+[project]
+name = "eidos"
+version = "0.1.0"
+description = "Gene annotation modeling using foundation models and structured decoding"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "accelerate>=1.13.0",
+    "biopython>=1.87",
+    "datasets>=4.8.4",
+    "gffutils>=0.14",
+    "numpy>=2.4.4",
+    "pandas>=3.0.2",
+    "pyarrow>=23.0.1",
+    "pyfaidx>=0.9.0.4",
+    "pyranges>=0.1.4",
+    "pysam>=0.23.3",
+    "pyyaml>=6.0.3",
+    "rich>=14.3.3",
+    "torch>=2.11.0",
+    "torchvision>=0.26.0",
+    "tqdm>=4.67.3",
+    "transformers>=5.5.3",
+    "typer>=0.24.1",
+    "wandb>=0.25.1",
+]
+
+[dependency-groups]
+dev = [
+    "marimo>=0.23.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["eidos*"]
